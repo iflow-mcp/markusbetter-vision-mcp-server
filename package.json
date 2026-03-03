@@ -1,5 +1,5 @@
 {
-  "name": "vision-mcp-server",
+  "name": "@iflow-mcp/markusbetter-vision-mcp-server",
   "version": "1.0.0",
   "description": "MCP server for providing vision capabilities to text models using ModelScope models",
   "main": "dist/index.js",
@@ -36,6 +36,6 @@
     "typescript": "^5.3.3"
   },
   "bin": {
-    "vision-mcp-server": "dist/index.js"
+    "iflow-mcp_markusbetter-vision-mcp-server": "dist/index.js"
   }
 }
